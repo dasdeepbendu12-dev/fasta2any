@@ -8,7 +8,7 @@ dynamic = ["version"]
 description = "Convert FASTA files to CSV, TSV, Excel, TXT, JSON and Markdown with built-in sequence statistics."
 readme = "README.md"
 license = { text = "MIT" }
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 authors = [{ name = "dasdeepbendu12-dev" }]
 keywords = ["bioinformatics", "fasta", "csv", "excel", "tsv", "sequence", "gc-content", "converter"]
 classifiers = [
@@ -42,4 +42,4 @@ testpaths = ["tests"]
 
 [tool.ruff]
 line-length = 110
-target-version = "py39"
+target-version = "py310"

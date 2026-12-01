@@ -5,7 +5,7 @@
 **Turn any FASTA file into a clean CSV, TSV, Excel, TXT, JSON or Markdown table, with the sequence statistics you actually need already calculated.**
 
 [![CI](https://github.com/dasdeepbendu12-dev/fasta2any/actions/workflows/ci.yml/badge.svg)](https://github.com/dasdeepbendu12-dev/fasta2any/actions/workflows/ci.yml)
-![Python](https://img.shields.io/badge/python-3.9%20%7C%203.10%20%7C%203.11%20%7C%203.12%20%7C%203.13-blue)
+![Python](https://img.shields.io/badge/python-3.10%20%7C%203.11%20%7C%203.12%20%7C%203.13-blue)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 ![Code style: ruff](https://img.shields.io/badge/lint-ruff-orange)
 ![Dependencies](https://img.shields.io/badge/dependencies-1%20(openpyxl)-brightgreen)
@@ -256,7 +256,7 @@ pytest            # 67 tests
 ruff check .      # lint
 ```
 
-CI runs the test suite on Python 3.9 to 3.13 (Linux) plus Windows and macOS on every push and pull request.
+CI runs the test suite on Python 3.10 to 3.13 (Linux) plus Windows and macOS on every push and pull request.
 
 ### Project layout
 

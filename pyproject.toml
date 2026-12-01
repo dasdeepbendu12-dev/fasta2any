@@ -1,0 +1,45 @@
+[build-system]
+requires = ["setuptools>=61", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fasta2any"
+dynamic = ["version"]
+description = "Convert FASTA files to CSV, TSV, Excel, TXT, JSON and Markdown with built-in sequence statistics."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+authors = [{ name = "dasdeepbendu12-dev" }]
+keywords = ["bioinformatics", "fasta", "csv", "excel", "tsv", "sequence", "gc-content", "converter"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Intended Audience :: Science/Research",
+    "Topic :: Scientific/Engineering :: Bio-Informatics",
+    "Environment :: Console",
+]
+dependencies = ["openpyxl>=3.0"]
+
+[project.optional-dependencies]
+dev = ["pytest>=7", "pytest-cov", "ruff"]
+
+[project.scripts]
+fasta2any = "fasta2any.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/dasdeepbendu12-dev/fasta2any"
+Issues = "https://github.com/dasdeepbendu12-dev/fasta2any/issues"
+
+[tool.setuptools.dynamic]
+version = { attr = "fasta2any.__version__" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 110
+target-version = "py39"

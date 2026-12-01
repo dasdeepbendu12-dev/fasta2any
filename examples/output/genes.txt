@@ -1,0 +1,22 @@
+# fasta2any summary
+# sequences            6
+# total_length         1460
+# min_length           48
+# max_length           420
+# mean_length          243.33
+# median_length        300.5
+# N50                  343
+# L50                  2
+# N90                  300
+# L90                  4
+# overall_gc_content   47.01
+# DNA_sequences        6
+#
+id          description                                                               type  length  gc_content  gc_skew  n_count  molecular_weight  gravy  sequence
+----------  ------------------------------------------------------------------------  ----  ------  ----------  -------  -------  ----------------  -----  ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+contig_001  synthetic contig with an ORF [organism=Synthetic construct] [gene=demoA]  DNA   343     44.02       -0.0728  0        105846.66                CTACAGTGTCGGGCTTCGAGGTTCCGACAAATAACTACGTATGTCAAAACGTGCTGAATTCGAATCACAGGCTTTCTTAGCTGAACGTCGTGAATTAGAATTCCGTGCTCAGGAATTACAGGCTCAGCAGCGTGCTTTAGCTTTCAAAGGCCGTAAATTCGAACAGGGCTTCAAAGAACAGCAGTTATCAGAATTCGAACAGGCTCAGTTACTATTCCGTTCACTACAGCTATCAGGCTTAAAATTAGAACAGGGCTTCCTATCACTAGGCCAGGAAGAATTCTAATTCCCTTAAAACGCACCGTGGGGATTTTCCAGAAAACAAAACATGACCCATTCCAAC
+contig_002  GC-rich region [organism=Synthetic construct]                             DNA   420     67.14       0.0142   0        129927.36                CGCATGAGAGTTGCCCGGGCCGTTGGGCGCAACCGTCTTTCCCCCGTTCGGAGTGGCCGCGTCCTGCAATGAGTGCGAATGGTCTGCCCCGCCATCCGTCTGGGACCAGCCGGCGGGAGCCGGGGTCGGGGCGCTGTTCGTGAACACAGGTAGGATTCTCCTGCCGCCCGAGCACGGATGTACAGCACTGCATGGAAGCATGGATATCCGTCAGCACACCCGCGCCACAGGCCTAGCCGCGGTCGGGCCAAAGCCATTGCCCCACCTTGCTCCACCGCGACACAACCGGGGGTCCTAGGAGTGGGAGGGGGGTGGCAACAGGGGGCAGGGGGAGCACGCGTCCCGGGGAACGCGAACGGGCGCCATCTTACGTCCCTCGAGTAGGTGCTCAACCCACCTAGGATGTCCCTGCCCAAGCTC
+contig_003  AT-rich region with Ns [organism=Synthetic construct]                     DNA   300     25.36       -0.2113  20       86247.45                 AGACTTTGTTGTATCTGAATACAATTATAGCAAATCATTCAAAAAAAGTTCCGCAAATAGGTAAACCTTTAATTCGACTTTTAAAGTTTGTCGATATGAAAGTAAGGCAGAACTGTCAATTAACTCATTAAACTATTGATATAATATCAANNNNNNNNNNNNNNNNNNNNCTTACATAAACTTTTTAATTATCCAAAACTATACTTCACCTACTACTTAAATATTAATGATAAATTGTAACTTCACCTATTTTGAACTAATAAAGATTTAAACTCACGTTTTATAGCTAAAATGACTGAT
+contig_004  short fragment                                                            DNA   48      45.83       0        0        14873.52                 GTACTTTACAATGTCTCCTTAGGACAACGGAACGACATGAACGGAAGC
+contig_005  duplicate of contig_004                                                   DNA   48      45.83       0        0        14873.52                 GTACTTTACAATGTCTCCTTAGGACAACGGAACGACATGAACGGAAGC
+contig_006  reverse-strand copy of the demoA ORF [gene=demoB]                         DNA   301     42.86       -0.0388  0        92828.23                 CCTCGCCTTCAGAATCTCTCAAGGTAGCGATTAGAATTCTTCCTGGCCTAGTGATAGGAAGCCCTGTTCTAATTTTAAGCCTGATAGCTGTAGTGAACGGAATAGTAACTGAGCCTGTTCGAATTCTGATAACTGCTGTTCTTTGAAGCCCTGTTCGAATTTACGGCCTTTGAAAGCTAAAGCACGCTGCTGAGCCTGTAATTCCTGAGCACGGAATTCTAATTCACGACGTTCAGCTAAGAAAGCCTGTGATTCGAATTCAGCACGTTTTGACATCGTACTTAATTCATCTGTATACTTA
